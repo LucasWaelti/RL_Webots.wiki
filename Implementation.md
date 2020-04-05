@@ -1,0 +1,1 @@
+This page details how the training is implemented. 
