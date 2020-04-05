@@ -1,5 +1,5 @@
 ## Overview 
-The goal of this repository is to show how **Reinforcement Learning (RL)** can be used within [Webots](https://cyberbotics.com/) to train agents solve a given task. 
+The goal of this repository is to show how **Reinforcement Learning (RL)** can be used within [Webots](https://cyberbotics.com/) to train agents to solve a given task. 
 
 The code presented in this repository was adapted from a semester project at the [Distributed Intelligent Systems and Algorithms Laboratory (DISAL)](https://www.epfl.ch/labs/disal/). A summary of the project can be found [here](https://disalw3.epfl.ch/teaching/student_projects/ay_2019-20/ws/DISAL-SP133_summary.pdf). 
 
