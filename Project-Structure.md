@@ -27,7 +27,7 @@ It contains two elements:
 * `utils/`: this folder contains more general source code such as an interface to control the robot (`khepera.cpp`), reward computations (`reward.cpp`), state measurement (`state.cpp`) and utility functions to help handle the training (`training_handler.cpp`).
 
 ## log_analyzer/
-The logs generated during training can be analyzed by the provided python script `vpg_analyzer.py`. This requires python3, with installed packages: numpy, pandas, matplotlib. 
+The logs generated as a csv file during training can be plotted at any time during or after training by the provided python script `vpg_analyzer.py`. This requires python3, with installed packages: numpy, pandas, matplotlib. 
 
 ## unit_test/
 A series of simple tests are implemented in `vpg_test.cpp` to verify the good functioning of the shared object. 
