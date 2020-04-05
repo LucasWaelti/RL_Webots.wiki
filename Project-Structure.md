@@ -15,7 +15,7 @@ The home folders contains several scripts to build and clean the project:
 * `clean_project.sh`: cleans both the shared object and the controller. 
 
 ## controllers/
-There are two controllers. 
+There are two controllers: 
 ### khepera_test/
 This controller implements a simple obstacle avoidance controller based on the demo controller `khepera.c` provided by Cyberbotics. It makes use for this of the same functions that are used by the trained agent to control the robot defined in `libraries/utils/khepera.cpp`. 
 ### vpg_controller/
