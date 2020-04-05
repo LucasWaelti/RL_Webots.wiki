@@ -1,3 +1,6 @@
+This page covers the implementation details of the project. 
+
+# Running the controller 
 The controller can be run in two modes: 
 * *"training"* mode
 * *"eval"* mode
@@ -17,3 +20,23 @@ At each time step, following actions are taken:
 7. If point 6 was true, the simulation is then reset and the robot is moved to a predefined location in the arena and a new trial is restarted. 
 
 The training will last for as many trials defined in `vpg_parameters.hpp`. 
+
+# Files overview
+
+## Controller
+The controller is composed of the two source files `vpg_controller.cpp` and `vpg_arbitrator.cpp`. They are responsible for orchestrating the whole process as described above. 
+
+## Utils
+The `utils/` folder contains various functionalities. All files in this folder are compiled as part of the controller. 
+### data_logger.cpp
+The data logger allows to dump into a csv file data generated during training to monitor the state of the process and verify the agent is progressing. The generated data can be plotted by running the `vpg_analyzer.py` script at any time during training. 
+### khepera.cpp
+This file handles the interaction with Webots and offers only a high level interface to control the robot. 
+### state.cpp
+The state of the robot is defined by the reading of its eight IR sensors surrounding it (normalized between [0,1], 0 meaning no obstacle and 1 an obstacle is close) as well as the current wheel velocities (normalized between [0,1], 0 meaning max negative speed, 1 max positive speed and 0.5 stop). 
+### reward.cpp
+The reward is computed based on the previous and current state of the robot. It encourages the robot to drive forward and to avoid obstacles. 
+### training_handler.cpp
+This file offers function to act on the environment such as moving the robot between trials during training or detect collisions. 
+
+## vpg_network
